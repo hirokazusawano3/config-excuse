@@ -1,0 +1,1 @@
+I generated all 400 lines because the ticket said 'make it configurable' — the hello world takes one line; the other 399 are my apology, written in advance, in YAML.
